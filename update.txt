@@ -1,1 +1,1 @@
-<v1.0.3><该版本为这是发布的第一个测试版><https://github.com/xunhenb/XHHarness/>
+<v1.0.4><该版本添加了网页搜索的工具，AI可以直接调用本地工具进行网页访问，并且支持从网页拷贝下载文件><https://raw.githubusercontent.com/xunhenb/XHHarness/main/XHHarness.apk>
