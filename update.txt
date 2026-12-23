@@ -1,1 +1,1 @@
-<v1.0.4><1.该版本添加了网页搜索的工具，AI可以直接调用本地工具进行网页访问，并且支持从网页拷贝下载文件2.修复了悬浮窗无法同意放行危险指令的BUG。><https://raw.githubusercontent.com/xunhenb/XHHarness/main/XHHarness.apk>
+<v1.0.4><1.该版本添加了网页搜索的工具，AI可以直接调用本地工具进行网页访问，并且支持从网页拷贝下载文件2.修复了悬浮窗无法同意放行危险指令的BUG。><https://raw.githubusercontent.com/xunhenb/XHHarness/main/XHHarness.zip>
