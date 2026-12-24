@@ -1,2 +1,1 @@
-<v1.0.5><1.该版本修复了网页搜索工具超时BUG。2.修复了web_download下载大文件超时问题。3.为每个工具添加延时设置。4.
-添加了网页读取工具，可以让AI直接读取访问网页><https://raw.githubusercontent.com/xunhenb/XHHarness/main/XHHarness.zip>
+<v1.0.6><1.该版本内置了终端，使AI可以更灵活地执行指令并且可以运行python等操作。2.修复了已知BUG><https://raw.githubusercontent.com/xunhenb/XHHarness/main/XHHarness.zip>
